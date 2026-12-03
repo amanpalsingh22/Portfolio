@@ -1,29 +1,22 @@
-import About from "@/components/sections/About";
-import Certificates from "@/components/sections/Certificates";
-import Contact from "@/components/sections/Contact";
-import Education from "@/components/sections/Education";
-import Experience from "@/components/sections/Experience";
-import Extracurriculars from "@/components/sections/Extracurriculars";
-import Footer from "@/components/sections/Footer";
-import Hero from "@/components/sections/Hero";
-import Navbar from "@/components/sections/Navbar";
-import Projects from "@/components/sections/Projects";
-import Skills from "@/components/sections/Skills";
+import About from "@/components/bento/About";
+import Contact from "@/components/bento/Contact";
+import Experience from "@/components/bento/Experience";
+import Footer from "@/components/bento/Footer";
+import Hero from "@/components/bento/Hero";
+import Navbar from "@/components/bento/Navbar";
+import Skills from "@/components/bento/Skills";
+import Work from "@/components/bento/Work";
 
 export default function Home() {
   return (
     <>
-      <div className="ambient-shell" aria-hidden="true" />
       <Navbar />
       <main>
         <Hero />
-        <Projects />
+        <Work />
         <Experience />
         <Skills />
         <About />
-        <Certificates />
-        <Education />
-        <Extracurriculars />
         <Contact />
       </main>
       <Footer />
