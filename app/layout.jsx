@@ -13,9 +13,9 @@ const themeScript = `
 `;
 
 export const metadata = {
-  title: "Amanpal Singh | Full-Stack Web Developer Portfolio",
+  title: "Amanpal Singh | Full-Stack, Android & Game Developer Portfolio",
   description:
-    "Portfolio of Amanpal Singh, a full-stack web developer skilled in React, Next.js, Tailwind CSS, REST APIs, AI APIs, and real-time web applications.",
+    "Portfolio of Amanpal Singh, a full-stack, Android and game developer building web apps with React and Next.js, native Android apps in Kotlin, React Native apps, and multiplayer games with Phaser and Unity.",
   icons: {
     icon: [
       { url: "/icon.png", type: "image/png", sizes: "477x477" },

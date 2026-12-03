@@ -4,9 +4,10 @@ import { motion } from "framer-motion";
 import SectionHeader from "@/components/ui/SectionHeader";
 
 const skillGroups = {
-  Languages: ["JavaScript", "C++", "C"],
+  Languages: ["JavaScript", "TypeScript", "Kotlin", "C#", "C++", "C"],
   Frontend: ["React", "Next.js", "Tailwind CSS", "Material UI", "Bootstrap", "HTML", "CSS"],
-  "Backend & Data": ["Node.js", "Express.js", "REST APIs", "Socket.IO", "MongoDB", "MySQL"],
+  "Mobile & Games": ["Jetpack Compose", "Android", "React Native", "Expo", "Unity", "Phaser"],
+  "Backend & Data": ["Node.js", "Express.js", "REST APIs", "Socket.IO", "Supabase", "MongoDB", "MySQL", "Room"],
   "AI & Integrations": ["OpenAI API", "Anthropic API", "Cloudinary"],
   "Developer Tools": ["Git", "GitHub"],
   "Professional Skills": ["Problem Solving", "Collaboration", "Project Management", "Adaptability"]

@@ -21,7 +21,7 @@ export default function About() {
         <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
           <MotionCard className="p-4 sm:p-6 md:p-8">
             <p className="text-muted text-base leading-7 sm:text-lg sm:leading-8">
-              Amanpal Singh is a Computer Science Engineering student at Lovely Professional University and a full-stack web developer focused on building practical, scalable, and visually polished web applications. He has experience developing role-based dashboards, real-time chat systems, AI quiz generation tools, and responsive frontend interfaces. His work combines strong problem-solving skills, clean UI development, API integration, and adaptability across modern web technologies.
+              Amanpal Singh is a Computer Science Engineering student at Lovely Professional University and a full-stack, Android, and game developer focused on building practical, polished products across web and mobile. He has built role-based dashboards, real-time chat systems, AI quiz tools, a live multiplayer browser RPG, a habit tracker that syncs a native Android app with the web, a published Android quiz app, and React Native and Unity games. His work combines strong problem-solving skills, clean UI development, API and backend integration, and adaptability across modern web, mobile, and game technologies.
             </p>
           </MotionCard>
           <div className="grid gap-3 sm:grid-cols-2 sm:gap-4">

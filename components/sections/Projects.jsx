@@ -11,6 +11,54 @@ import { trackEvent } from "@/lib/analytics";
 
 const projects = [
   {
+    title: "Wildroot Multiplayer RPG",
+    duration: "November 2026",
+    description:
+      "Built and launched a monster-taming RPG that runs in the browser, with online exploration races for up to 50 players. Built with Phaser, React, and TypeScript, and live on PlayRovo.",
+    features: [
+      "115 collectible creatures, turn-based battles and two gyms",
+      "Two large regions with ten towns and talking residents",
+      "Field map with waypoints and pathfinding",
+      "Autosave to IndexedDB, keyboard and touch controls"
+    ],
+    accent: "green",
+    privateRepo: true,
+    demoUrl: "https://playrovo.com",
+    demoLabel: "Play Live",
+    gallerySummary: "Live game screens covering the open world, the PlayRovo landing page, town conversations, gym badges, and the creature field guide.",
+    screenshots: [
+      { src: "/projects/wildroot/open-world.webp", label: "Open world" },
+      { src: "/projects/wildroot/playrovo-landing.webp", label: "PlayRovo landing" },
+      { src: "/projects/wildroot/town-conversation.webp", label: "Town conversation" },
+      { src: "/projects/wildroot/gym-badge.webp", label: "Gym badge" },
+      { src: "/projects/wildroot/field-guide.webp", label: "Field guide" }
+    ]
+  },
+  {
+    title: "DayOS Habit Tracker",
+    duration: "September 2026 - Present",
+    description:
+      "Built a daily life tracker for habits, measurements, spending, and mood, with a reflection for each day. A native Android app in Kotlin and Jetpack Compose, synced through Supabase with a React web app.",
+    features: [
+      "Native Android app with Compose, Hilt and Room",
+      "React web app synced with the phone",
+      "Home-screen widgets and a focus timer with Live Updates",
+      "Offline-first with cloud sync and Drive backup"
+    ],
+    accent: "violet",
+    privateRepo: true,
+    demoUrl: "https://dayos.amanpalsingh.in",
+    demoLabel: "Website",
+    gallerySummary: "DayOS screens covering the web dashboard, the Android today view, the focus timer, time logging, and the daily journal.",
+    screenshots: [
+      { src: "/projects/dayos/web-dashboard.webp", label: "Web dashboard" },
+      { src: "/projects/dayos/android-today.webp", label: "Android today" },
+      { src: "/projects/dayos/focus-timer.webp", label: "Focus timer" },
+      { src: "/projects/dayos/log-time.webp", label: "Log time" },
+      { src: "/projects/dayos/journal.webp", label: "Journal" }
+    ]
+  },
+  {
     title: "Germany Quiz Image Trivia",
     duration: "May - June 2026",
     description:
@@ -22,7 +70,7 @@ const projects = [
       "History timeline learning with explanations"
     ],
     accent: "green",
-    githubUrl: "https://github.com/amanpalsingh22/Germany-Quiz",
+    privateRepo: true,
     demoUrl: "https://play.google.com/store/apps/details?id=com.studex.germanyhistoryquiz&pcampaignid=web_share",
     demoLabel: "Play Store",
     gallerySummary: "Published Android app screens covering daily quizzes, category browsing, history learning, profile stats, and quiz explanations.",
@@ -32,6 +80,52 @@ const projects = [
       { src: "/projects/germany-quiz/history-events.png", label: "History events" },
       { src: "/projects/germany-quiz/profile-stats.png", label: "Profile stats" },
       { src: "/projects/germany-quiz/quiz-explanation.png", label: "Quiz explanation" }
+    ]
+  },
+  {
+    title: "Cashlife Business Game",
+    duration: "November 2026",
+    description:
+      "Built a life and business simulation game for Android with a browser edition for PC, from one React Native and Expo codebase, plus a TypeScript game server for the shared multiplayer world.",
+    features: [
+      "Founder mode and life stories with companies and markets",
+      "Live multiplayer world with auctions and ranked seasons",
+      "Google sign-in that keeps guest progress, cloud saves",
+      "Desktop web layout and Expo EAS release builds"
+    ],
+    accent: "green",
+    privateRepo: true,
+    demoLabel: "Demo",
+    gallerySummary: "Cashlife screens covering the desktop game room, the world leaderboard, company management, and the Android app in light and dark themes.",
+    screenshots: [
+      { src: "/projects/cashlife/game-room.webp", label: "Game room" },
+      { src: "/projects/cashlife/leaderboard.webp", label: "Leaderboard" },
+      { src: "/projects/cashlife/company-empire.webp", label: "Company empire" },
+      { src: "/projects/cashlife/android-game-room.webp", label: "Android app" },
+      { src: "/projects/cashlife/dark-theme.webp", label: "Dark theme" }
+    ]
+  },
+  {
+    title: "One Body Co-op Party Game",
+    duration: "November 2026 - Present",
+    description:
+      "Building a co-op physics party game for Android and iOS in Unity 6, where two to four friends each control one limb of a clumsy creature. Online play uses Netcode for GameObjects with Unity Relay and Lobby.",
+    features: [
+      "Twelve co-op jobs and Party Versus for up to 8 players",
+      "Positional voice chat with Vivox",
+      "Active ragdoll physics movement",
+      "One-tap replays cut into vertical clips, 276 automated tests"
+    ],
+    accent: "violet",
+    privateRepo: true,
+    demoLabel: "In development",
+    gallerySummary: "One Body store screens covering the co-op creature, instant replays, Party Versus, the twelve jobs, and unlockable stars, hats, and colours.",
+    screenshots: [
+      { src: "/projects/one-body/store-hero.webp", label: "Store hero" },
+      { src: "/projects/one-body/instant-replay.webp", label: "Instant replay" },
+      { src: "/projects/one-body/party-versus.webp", label: "Party Versus" },
+      { src: "/projects/one-body/co-op-jobs.webp", label: "Co-op jobs" },
+      { src: "/projects/one-body/unlocks.webp", label: "Unlocks" }
     ]
   },
   {
@@ -356,14 +450,14 @@ function ProjectScreenshots({ screenshots, title, summary }) {
   );
 }
 
-function ProjectAction({ href, icon: Icon, label, onClick }) {
+function ProjectAction({ href, icon: Icon, label, onClick, disabledTitle }) {
   const className = "inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md border px-3 py-2 text-xs font-semibold transition";
 
   if (!href) {
     return (
       <span
         aria-disabled="true"
-        title={`${label} coming soon`}
+        title={disabledTitle || `${label} coming soon`}
         className={`${className} border-soft bg-soft text-subtle cursor-not-allowed`}
       >
         <Icon size={14} /> {label}
@@ -390,8 +484,8 @@ export default function Projects() {
       <div className="mx-auto max-w-7xl">
         <SectionHeader
           eyebrow="Featured Projects"
-          title="Real-world builds across mobile, realtime, and AI."
-          description="Each project highlights practical product thinking: responsive UI, API workflows, integration details, and clean user experience."
+          title="Real-world builds across web, mobile, games, and AI."
+          description="Live web apps, native and cross-platform mobile apps, and multiplayer games, each designed and built end to end, from clean UI to the backend behind it."
         />
         <div className="grid items-stretch gap-6 lg:grid-cols-2 xl:grid-cols-3">
           {projects.map((project, index) => (
@@ -415,7 +509,12 @@ export default function Projects() {
                 </ul>
               </div>
               <div className="mt-5 grid grid-cols-1 gap-2 min-[420px]:grid-cols-2 sm:mt-6">
-                <ProjectAction href={project.githubUrl} icon={Github} label="GitHub" />
+                <ProjectAction
+                  href={project.githubUrl}
+                  icon={Github}
+                  label={project.privateRepo ? "Private repo" : "GitHub"}
+                  disabledTitle={project.privateRepo ? "Source code is in a private repository" : undefined}
+                />
                 <ProjectAction
                   href={project.demoUrl}
                   icon={Radio}
