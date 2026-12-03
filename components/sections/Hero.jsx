@@ -5,11 +5,11 @@ import { ArrowDown, Download, Github, Linkedin, Mail } from "lucide-react";
 import BrandLogo from "../ui/BrandLogo";
 import { trackEvent } from "@/lib/analytics";
 
-const badges = ["Next.js", "AI APIs", "Socket.IO"];
+const badges = ["Next.js", "React Native", "Kotlin", "Unity", "Phaser", "Supabase"];
 const focusAreas = [
-  ["Product UI", "Clean interfaces"],
-  ["AI Workflows", "Practical automations"],
-  ["Realtime Apps", "Live interactions"]
+  ["Web Apps", "React and Next.js"],
+  ["Mobile Apps", "Android and cross-platform"],
+  ["Games", "Multiplayer, web and Unity"]
 ];
 
 export default function Hero() {
@@ -25,13 +25,13 @@ export default function Hero() {
             Amanpal Singh / Portfolio
           </p>
           <h1 className="text-strong max-w-3xl text-4xl font-semibold leading-tight tracking-tight sm:text-5xl md:text-7xl">
-            Full-Stack Developer.
+            Full-Stack, Android &amp; Game Developer.
           </h1>
           <p className="text-primary mt-4 max-w-3xl text-xl font-medium leading-tight sm:text-2xl md:mt-5 md:text-3xl">
-            Building clean, responsive, AI-powered, and real-time web applications.
+            Building complete web apps, mobile apps, and multiplayer games that ship.
           </p>
           <p className="text-muted mt-4 max-w-2xl text-base leading-7 sm:text-lg sm:leading-8 md:mt-5">
-            I build complete web products—from real-time chat systems and AI tools to role-based dashboards—using React, Next.js, APIs, and modern backend integrations.
+            From a live multiplayer browser RPG and a habit tracker that syncs Android with the web to React Native and Unity games, I build products end to end with React, Next.js, Kotlin, React Native, Unity, and modern backends.
           </p>
           <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap">
             <a href="#projects" className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-ink px-5 py-3 font-semibold text-white transition hover:-translate-y-0.5 hover:bg-cyanGlow sm:w-auto dark:bg-white dark:text-ink dark:hover:bg-cyan-100">
@@ -66,7 +66,7 @@ export default function Hero() {
               <BrandLogo decorative priority sizes="64px" className="h-14 w-14 shrink-0 sm:h-16 sm:w-16" />
               <div>
                 <p className="text-subtle text-sm">Current focus</p>
-                <h2 className="text-strong mt-1 text-xl font-semibold tracking-tight sm:text-2xl">Practical product interfaces</h2>
+                <h2 className="text-strong mt-1 text-xl font-semibold tracking-tight sm:text-2xl">Web, mobile and games</h2>
               </div>
             </div>
             <span className="rounded-md border border-greenGlow/20 bg-greenGlow/10 px-3 py-1.5 text-xs font-semibold text-greenGlow">

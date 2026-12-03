@@ -9,7 +9,7 @@ export default function Footer() {
           <BrandLogo decorative idPrefix="footer-logo" className="h-10 w-10 shrink-0" />
           <div>
             <h2 className="text-strong font-semibold">Amanpal Singh</h2>
-            <p className="text-subtle text-sm">Full-Stack Web Developer</p>
+            <p className="text-subtle text-sm">Full-Stack, Android &amp; Game Developer</p>
           </div>
         </div>
         <div className="flex justify-center gap-3">
