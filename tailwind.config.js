@@ -1,27 +1,34 @@
 /** @type {import('tailwindcss').Config} */
+const token = (name) => `rgb(var(--${name}) / <alpha-value>)`;
+
 module.exports = {
   darkMode: "class",
   content: [
     "./app/**/*.{js,jsx,ts,tsx}",
-    "./components/**/*.{js,jsx,ts,tsx}"
+    "./components/**/*.{js,jsx,ts,tsx}",
+    "./lib/**/*.{js,jsx,ts,tsx}"
   ],
   theme: {
     extend: {
       colors: {
-        ink: "rgb(var(--color-ink) / <alpha-value>)",
-        panel: "rgb(var(--color-panel) / <alpha-value>)",
-        cyanGlow: "rgb(var(--color-cyan-glow) / <alpha-value>)",
-        blueGlow: "rgb(var(--color-blue-glow) / <alpha-value>)",
-        violetGlow: "rgb(var(--color-violet-glow) / <alpha-value>)",
-        greenGlow: "rgb(var(--color-green-glow) / <alpha-value>)"
+        bg: token("bg"),
+        tile: token("tile"),
+        soft: token("soft"),
+        line: token("line"),
+        ink: token("ink"),
+        muted: token("muted"),
+        subtle: token("subtle"),
+        accent: token("accent"),
+        "accent-text": token("accent-text"),
+        "accent-soft": token("accent-soft"),
+        "accent-soft-ink": token("accent-soft-ink"),
+        inverse: token("inverse"),
+        "on-inverse": token("on-inverse"),
+        live: token("live")
       },
-      boxShadow: {
-        glow: "var(--shadow-glow)",
-        violet: "var(--shadow-violet)"
-      },
-      backgroundImage: {
-        "grid-pattern":
-          "linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px)"
+      fontFamily: {
+        sans: ["var(--font-inter)", "ui-sans-serif", "system-ui", "sans-serif"],
+        display: ["var(--font-display)", "var(--font-inter)", "ui-sans-serif", "sans-serif"]
       }
     }
   },

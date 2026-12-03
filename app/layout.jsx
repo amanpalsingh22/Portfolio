@@ -1,5 +1,15 @@
+import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import PlausibleAnalytics from "@/components/analytics/PlausibleAnalytics";
+import MotionProvider from "@/components/bento/MotionProvider";
+
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-display",
+  display: "swap"
+});
 
 const themeScript = `
   try {
@@ -28,11 +38,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning className={`${inter.variable} ${spaceGrotesk.variable}`}>
       <body>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <PlausibleAnalytics />
-        {children}
+        <MotionProvider>{children}</MotionProvider>
       </body>
     </html>
   );
